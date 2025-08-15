@@ -24,6 +24,9 @@ public class Main{
       return "Employee[name"+name+",id="+id+",Salary="+calculateSalary()+"]";
     }
   }
+
+
+
   class FullTimeEmployee extends Employee{
     private double monthlySalary;
     //used inheritance here from Employee class
@@ -32,6 +35,24 @@ public class Main{
       super(name,id);
       this.monthlySalary = monthlySalary;
     }
+    @Override
+    public double calculateSalary(){
+      return monthlySalary;
+    }
+  }
+
+
+
+
+  class PartTimeEmployee extends Employee{
+    private int hoursWorked;
+    private double hourlyRate;
+    public PartTimeEmployee(String name,int id,int hoursWorked,double hourlyRate){
+      super(name,id);
+      this.hoursWorked=hoursWorked;
+      this.hourlyRate = hourlyRate;
+    }
+    
   }
   public static void main(String[] args) {
     System.out.println("hello world");
