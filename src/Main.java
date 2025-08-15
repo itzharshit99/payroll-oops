@@ -24,6 +24,15 @@ public class Main{
       return "Employee[name"+name+",id="+id+",Salary="+calculateSalary()+"]";
     }
   }
+  class FullTimeEmployee extends Employee{
+    private double monthlySalary;
+    //used inheritance here from Employee class
+    public FullTimeEmployee(String name,int id,double monthlySalary){
+      //using super method so that to inherit parent class constructor var
+      super(name,id);
+      this.monthlySalary = monthlySalary;
+    }
+  }
   public static void main(String[] args) {
     System.out.println("hello world");
   }
