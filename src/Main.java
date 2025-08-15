@@ -8,6 +8,14 @@ public class Main{
       this.name = name;
       this.id = id;
     }
+
+    // getter and setter methods -- encapsulation
+    public String getName(){
+      return name;
+    }
+    public int getId(){
+      return id;
+    }
   }
   public static void main(String[] args) {
     System.out.println("hello world");
