@@ -64,6 +64,10 @@ public class Main{
   }
 
 
+
+
+
+
 class PayRollSystem{
   private ArrayList<Employee> employeeList;
   
@@ -86,6 +90,11 @@ class PayRollSystem{
     }
 
   }
+  public void displayEmployees() {
+    for (Employee employee : employeeList) {
+        System.out.println(employee);
+    }
+}
 }
 
   public static void main(String[] args) {
