@@ -1,4 +1,9 @@
+import java.util.ArrayList;
+
 public class Main{
+
+
+
   abstract class Employee{
     private String name;//access-modifiers
     private int id; // access-modifires
@@ -57,6 +62,32 @@ public class Main{
       return hoursWorked*hourlyRate;
     }
   }
+
+
+class PayRollSystem{
+  private ArrayList<Employee> employeeList;
+  
+  public PayRollSystem(){
+    employeeList = new ArrayList<>();
+  }
+  public void addEmployee(Employee employee){
+    employeeList.add(employee);
+  }
+  public void removeEmployee(int id){
+    Employee employeeToremove = null;
+    for(Employee employee:employeeList){
+      if(employee.getId() == id){
+        employeeToremove = employee;
+        break;
+      }
+    }
+    if(employeeToremove!=null){
+      employeeList.remove(employeeToremove);
+    }
+
+  }
+}
+
   public static void main(String[] args) {
     System.out.println("hello world");
   }
