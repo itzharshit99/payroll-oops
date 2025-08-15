@@ -4,7 +4,7 @@ public class Main{
 
 
 
-  abstract class Employee{
+  static abstract class Employee{
     private String name;//access-modifiers
     private int id; // access-modifires
 
@@ -32,7 +32,7 @@ public class Main{
 
 
 
-  class FullTimeEmployee extends Employee{
+  static class FullTimeEmployee extends Employee{
     private double monthlySalary;
     //used inheritance here from Employee class
     public FullTimeEmployee(String name,int id,double monthlySalary){
@@ -49,7 +49,7 @@ public class Main{
 
 
 
-  class PartTimeEmployee extends Employee{
+  static class PartTimeEmployee extends Employee{
     private int hoursWorked;
     private double hourlyRate;
     public PartTimeEmployee(String name,int id,int hoursWorked,double hourlyRate){
@@ -68,7 +68,7 @@ public class Main{
 
 
 
-class PayRollSystem{
+static class PayRollSystem{
   private ArrayList<Employee> employeeList;
   
   public PayRollSystem(){
@@ -98,6 +98,18 @@ class PayRollSystem{
 }
 
   public static void main(String[] args) {
-    System.out.println("hello world");
+    PayRollSystem payrollsystem = new PayRollSystem(); //  this is payrollsystem object
+    FullTimeEmployee emp1 = new FullTimeEmployee("harshit", 1, 100000);
+    PartTimeEmployee emp2 = new PartTimeEmployee("hardik", 2, 10, 100);
+    payrollsystem.addEmployee(emp1);
+    payrollsystem.addEmployee(emp2);
+
+    System.out.println("initial employee details:");
+    payrollsystem.displayEmployees();
+    System.out.println("removing employee");
+    payrollsystem.removeEmployee(2);
+    System.out.println("remaining employee details");
+    payrollsystem.displayEmployees();
+
   }
 }
