@@ -16,8 +16,13 @@ public class Main{
     public int getId(){
       return id;
     }
-
+    // abstract method
     public abstract double calculateSalary();
+
+    @Override
+    public String toString(){
+      return "Employee[name"+name+",id="+id+",Salary="+calculateSalary()+"]";
+    }
   }
   public static void main(String[] args) {
     System.out.println("hello world");
