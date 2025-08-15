@@ -52,7 +52,10 @@ public class Main{
       this.hoursWorked=hoursWorked;
       this.hourlyRate = hourlyRate;
     }
-    
+    @Override
+    public double calculateSalary(){
+      return hoursWorked*hourlyRate;
+    }
   }
   public static void main(String[] args) {
     System.out.println("hello world");
