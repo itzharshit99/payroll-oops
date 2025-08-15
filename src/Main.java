@@ -16,6 +16,8 @@ public class Main{
     public int getId(){
       return id;
     }
+
+    public abstract double calculateSalary();
   }
   public static void main(String[] args) {
     System.out.println("hello world");
